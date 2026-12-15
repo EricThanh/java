@@ -50,8 +50,5 @@ Sửa thông tin kết nối Oracle (URL, user, password) trong class kết nố
 ### 5. Chạy ứng dụng
 Mở project bằng IDE, cấu hình JavaFX SDK, rồi chạy class `Main` của ứng dụng.
 
-## Giao diện
 
-- Sidebar màu xanh đậm `#0f4c3a`, điểm nhấn màu xanh lá
-- Các trang: Dashboard, Sân bóng, Nhân viên, Khách hàng, Đặt sân
 
